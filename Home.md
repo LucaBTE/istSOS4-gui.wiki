@@ -2,8 +2,6 @@
 Large size project - duration 350 hrs
 
 Mentor: [Massimiliano Cannata](https://wiki.osgeo.org/wiki/Massimiliano_Cannata), [Daniele Strigaro](https://wiki.osgeo.org/wiki/Daniele_Strigaro), [Claudio Primerano](https://www.supsi.ch/claudio-primerano)
-Difficulty: Moderate
-Pre-requisites: JavaScript/TypeScript, REST-API, React
 
 ## Synopsis
 This project aims to develop a web-based administration interface for istSOS, making it easier to manage and monitor SensorThings API components. The interface will provide a user-friendly way to register, for example, new Sensors and Things, set metadata, and monitor sensor metrics such as received data, transmission delays, and overall system health.
