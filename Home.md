@@ -24,3 +24,16 @@ Currently, managing istSOS SensorThings API components requires manual API inter
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=for-the-badge)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)  
 [![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB&style=for-the-badge)](https://reactjs.org/)  
 [![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white&style=for-the-badge)](https://nodejs.org/)
+
+## Project Schedule
+
+All times are in **Europe/Rome** timezone.
+
+| Date Range                          | Evaluation Type           | Deadline           |
+|------------------------------------|---------------------------|--------------------|
+| July 14, 2025 – July 18, 2025      | Contributor Midterm Eval | Jul 18, 2025 – 8:00 PM |
+| July 14, 2025 – July 18, 2025      | Mentor Midterm Eval      | Jul 18, 2025 – 8:00 PM |
+| August 25, 2025 – September 01, 2025 | Contributor Final Submission | Sep 01, 2025 – 8:00 PM |
+| September 01, 2025 – September 08, 2025 | Mentor Final Evaluation    | Sep 08, 2025 – 8:00 PM |
+
+
